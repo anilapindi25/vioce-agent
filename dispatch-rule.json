@@ -1,0 +1,11 @@
+{
+  "dispatch_rule": {
+    "name": "telephony-individual",
+    "rule": { "dispatchRuleIndividual": { "roomPrefix": "call-" } },
+    "roomConfig": {
+      "agents": [
+        { "agentName": "telephony_agent", "metadata": "inbound call" }
+      ]
+    }
+  }
+}

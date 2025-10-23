@@ -1,0 +1,29 @@
+# Requirements inferred from agent_gemini.py and agent_telugu.py
+# Pin versions to recent stable releases where reasonable. Adjust if you have project-specific constraints.
+
+# Environment / helpers
+python-dotenv>=1.0.0
+
+# LiveKit Python SDK (provides livekit, livekit.agents, livekit.plugins)
+# If this package isn't available on PyPI under 'livekit', replace with the project's install instruction
+livekit>=0.0.0
+
+# Google Gemini / GenAI client used by the livekit plugins
+# This may be provided via 'google-genai' or 'google-api-core' depending on the environment.
+google-genai>=0.10.0
+
+# LlamaIndex (used in agent_telugu.py)
+llama-index>=0.10.0
+
+# Optional: common dependencies that LlamaIndex might require
+faiss-cpu>=1.7.4; platform_system != 'Windows'
+# On Windows, users should install faiss via conda or skip if not using FAISS.
+
+# If using async features and running with an ASGI server
+uvicorn>=0.21.1
+
+# HTTP requests for API calls
+requests>=2.31.0
+
+# Keep an explicit minimum Python version note in README or in packaging (not enforced here)
+
